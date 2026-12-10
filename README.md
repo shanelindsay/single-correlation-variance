@@ -6,8 +6,10 @@ for the Supplementary Materials and complete dataset bibliography).
 
 [data/matrices.csv](data/matrices.csv) contains one row per four-condition covariance matrix:
 344 matrices from 97 published studies. It gives the sample size, condition
-means, SDs, correlations, comparison details and focal yes/no label.
+means, SDs, correlations, comparison details, focal yes/no label, original
+OpenCogData source tags and curated experimental task families.
 [DATA_DICTIONARY.md](DATA_DICTIONARY.md) describes the columns.
+The [task metadata mapping](data/task_metadata.csv) records classification provenance.
 
 ## Run
 
@@ -31,4 +33,4 @@ handedness exclusions).
 The manuscript and [supplement](supplement.pdf) describe the methods and cite
 all included datasets.
 
-Code: [MIT](LICENSE-MIT); `data/matrices.csv`, `results/` and `supplement.pdf`: [CC BY 4.0](LICENSE-CC-BY-4.0).
+Code: [MIT](LICENSE-MIT); `data/` (including matrix and metadata tables), `results/` and `supplement.pdf`: [CC BY 4.0](LICENSE-CC-BY-4.0).
